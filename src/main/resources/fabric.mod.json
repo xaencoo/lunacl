@@ -1,0 +1,19 @@
+{
+ "schemaVersion": 1,
+ "id": "lunaclient",
+ "version": "${version}",
+ "name": "Luna Client",
+ "description": "Простой клиентский мод: HUD с координатами и FPS.",
+ "authors": ["you"],
+ "license": "MIT",
+ "environment": "client",
+ "entrypoints": {
+ "client": ["com.lunaclient.LunaClient"]
+ },
+ "depends": {
+ "fabricloader": ">=0.16.0",
+ "fabric-api": "*",
+ "minecraft": "~1.21.11",
+  "java": ">=21"
+ }
+}
